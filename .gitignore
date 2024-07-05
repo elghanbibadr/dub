@@ -20,7 +20,6 @@ dist/
 
 # local env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -42,7 +41,7 @@ apps/docs/openapi.json
 packages/stripe-app/.build/*
 .react-email
 .contentlayer
-.vscode
 *.csv
 *.ndjson
 .vitest
+config.bat
